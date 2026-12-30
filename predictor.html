@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 預測 · F1 檔案庫</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/predictor.css?v=2">
+</head>
+<body data-page="predictor">
+  <header class="site-header">
+    <a class="brand" href="index.html">F1<span>檔案庫</span></a>
+    <nav class="site-nav">
+      <a href="standings.html">排行榜</a>
+      <a href="schedule.html">賽程</a>
+      <a href="teams.html">車隊歷史</a>
+      <a href="drivers.html">車手歷史</a>
+      <a href="retired.html">退役車手</a>
+      <a href="moments.html">歷史名場面</a>
+      <a href="predictor.html" class="active">AI 預測</a>
+    </nav>
+  </header>
+
+  <main class="pw">
+    <h1>Pit Wall 策略室</h1>
+    <p class="pw-note">賽事資訊分析：使用已公布賽果與車隊背景整理候選，不提供假裝精準的勝率。新賽季賽程與成績公布後會接續更新。<a href="https://fantasy.formula1.com/en/" target="_blank" rel="noopener">參考官方 F1 Fantasy</a></p>
+    <div class="pw-quick">
+      <button type="button">綜合分析：下一季哪些車手值得關注？為什麼？</button>
+      <button type="button">下一站是哪裡？有哪些 Fantasy 觀察重點？</button>
+      <button type="button">分析 Mercedes 車隊近況與動力單元</button>
+    </div>
+    <form class="pw-form" id="pw-form">
+      <input id="pw-input" placeholder="問車手、車隊、近況、動力單元或下一站…" autocomplete="off">
+      <button type="submit">送出</button>
+    </form>
+    <div id="pw-output" aria-live="polite"></div>
+  </main>
+
+  <footer>F1 檔案庫 · 賽事分析僅供參考 · 賽果來源：Jolpica F1 API · Fantasy 請以官方資料為準</footer>
+  <script src="js/common.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/predictor.js?v=5"></script>
+</body>
+</html>

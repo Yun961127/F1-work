@@ -71,6 +71,7 @@ window.F1_ZH = {
   // 大獎賽譯名（key = API raceName）
   races: {
     "Australian Grand Prix": "澳洲大獎賽",
+    "Bahrain Grand Prix": "巴林大獎賽",
     "Chinese Grand Prix": "中國大獎賽",
     "Japanese Grand Prix": "日本大獎賽",
     "Miami Grand Prix": "邁阿密大獎賽",

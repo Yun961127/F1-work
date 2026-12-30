@@ -177,7 +177,10 @@
     if (page === "teams") DATA.teams.forEach(function (t) { html += teamCard(t); });
     else if (page === "drivers") DATA.drivers.forEach(function (d) { html += driverCard(d); });
     else if (page === "retired") DATA.retired.forEach(function (r) { html += retiredCard(r); });
-    else if (page === "moments") DATA.moments.forEach(function (m) { html += momentCard(m); });
+    else if (page === "moments") {
+      DATA.moments.slice().sort(function (a, b) { return b.year - a.year; })
+        .forEach(function (m) { html += momentCard(m); });
+    }
 
     grid.innerHTML = html;
   }
